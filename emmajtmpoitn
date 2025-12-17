@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emma</title>
+    <style>
+        /* IMPORT DE POLICES */
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            font-family: 'Lora', serif; /* Police type livre/lettre */
+            
+            /* FOND SAKURA DU JAPON */
+            background: 
+                linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)),
+                url('https://images.unsplash.com/photo-1522383225653-ed111181a951?q=80&w=2076&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        /* LA LETTRE (DESIGN BARBIE / CLEAN) */
+        .lettre-container {
+            background: rgba(255, 255, 255, 0.95);
+            width: 90%;
+            max-width: 700px;
+            padding: 50px;
+            margin: 50px 0;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+            position: relative;
+            
+            /* Touche Barbie : Bordure rose vif */
+            border: 4px solid #e0218a; 
+            z-index: 10;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: #333;
+            text-align: center;
+            font-size: 3.5rem;
+            margin-bottom: 30px;
+            /* Touche Harry Potter : Couleur cicatrice */
+            text-shadow: 2px 2px 0px #e0218a; 
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .signature {
+            text-align: right;
+            font-weight: bold;
+            margin-top: 40px;
+            font-style: italic;
+            font-size: 1.3rem;
+        }
+
+        /* ELEMENTS FLOTTANTS (DECORATIONS) */
+        .decor {
+            position: fixed;
+            font-size: 40px;
+            z-index: 5;
+            filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.3));
+            animation: flottement 6s ease-in-out infinite;
+        }
+
+        /* Positions spécifiques des objets demandés */
+        .starbucks { top: 10%; left: 5%; font-size: 60px; transform: rotate(-15deg); }
+        .potter { top: 15%; right: 8%; font-size: 50px; }
+        .monopoly { bottom: 20%; left: 5%; font-size: 55px; }
+        
+        /* Barbie Teresa en Roller (représentée par Roller + Style) */
+        .roller { 
+            bottom: 15%; 
+            right: 5%; 
+            font-size: 70px; 
+            animation: roule 3s ease-in-out infinite alternate;
+        }
+
+        /* LE SECRET CACHÉ */
+        .hidden-besson {
+            position: fixed;
+            bottom: 2px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 8px;
+            color: rgba(0,0,0,0.1); /* Presque invisible */
+            font-family: sans-serif;
+            z-index: 100;
+            cursor: help;
+            transition: all 0.3s;
+        }
+        .hidden-besson:hover {
+            color: #000;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* ANIMATIONS */
+        @keyframes flottement {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(5deg); }
+        }
+
+        @keyframes roule {
+            0% { transform: translateX(0) rotate(0deg); }
+            100% { transform: translateX(-20px) rotate(-10deg); }
+        }
+
+        /* RESPONSIVE (Pour téléphone) */
+        @media (max-width: 600px) {
+            .lettre-container { padding: 25px; width: 85%; }
+            h1 { font-size: 2.5rem; }
+            .decor { opacity: 0.6; } /* Moins visible sur petit écran pour lire */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="decor starbucks" title="Café Starbucks">☕🥤</div>
+    <div class="decor potter" title="Harry Potter">⚡👓</div>
+    <div class="decor monopoly" title="Monopoly">🎩🎲</div>
+    <div class="decor roller" title="Barbie Dream Besties Teresa">🛼💖</div>
+
+    <div class="lettre-container">
+        <h1>Emma</h1>
+        
+        <p>Je sais que ce genre de chose que tu apprécies moyennement.</p>
+        
+        <p>Tu vas tomber sur ce QR code quand tu vas fouiller un petit peu, alors si tu le lis, c’est que tu es partie, mais comme j’ai agi parfois comme un lâche et parfois sur des coups de tête, c’est un peu comme mon dernier message.</p>
+        
+        <p>Emma, tu as été une femme très importante dans ma vie.</p>
+        
+        <p>Grâce à toi, je suis, et je vais devenir l’homme que je rêverais de devenir, même si j’ai toujours voulu que ce soit à tes côtés, dans tes bras.</p>
+        
+        <p>Je ne suis pas venu ici pour parler de toi, mais de nous.</p>
+        
+        <p>Tu as été le moteur phare de notre couple, une femme tellement forte, tellement importante, que lorsque j’étais seul, j’entendais : « elle est où Emma ? » Et juste entendre cette phrase est une fierté. Je pense que tu en as conscience, que tu n’as peut-être pas été parfaite, mais je te rassure, je ne l’ai pas été non plus.</p>
+        
+        <p>Des choses ont été faites, certes, mais ne seront jamais racontées à qui que ce soit, même par colère.</p>
+        
+        <p>J’ai vraiment eu du mal à écrire cela. Je ne peux pas t’en dire plus dans ce message, mais si nous sommes partis en bons termes, on ne peut pas être amis, tu en as conscience.</p>
+        
+        <p>En revanche, je veillerai toujours sur toi et t’écouterai si tu en as besoin, alors appelle-moi ou envoie un mail, mdrrrr…</p>
+        
+        <p>Bref, je te le dis une dernière fois. Je t’aime.</p>
+
+        <p class="signature">Maxence, l’imbécile</p>
+    </div>
+
+    <div class="hidden-besson">Besson Chaussures 👠</div>
+
+</body>
+</html>
